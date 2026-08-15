@@ -1,0 +1,15 @@
+{
+  "approved" : false,
+  "approvedAt" : null,
+  "approvedBy" : null,
+  "assets" : [
+
+  ],
+  "generatedAt" : "2026-08-02T00:00:00Z",
+  "locale" : "en-GB",
+  "model" : "Chirp3-HD",
+  "provider" : "google-cloud-text-to-speech",
+  "releaseID" : "v1-ai",
+  "schemaVersion" : 1,
+  "source" : "synthetic"
+}

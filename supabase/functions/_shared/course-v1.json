@@ -1,0 +1,542 @@
+{
+  "version": "1.0.0",
+  "accent": "modern-rp",
+  "units": [
+    {
+      "id": "unit-1-foundations",
+      "order": 1,
+      "title": "Listening & Placement",
+      "subtitle": "Reset your ear and find a relaxed British starting point.",
+      "lessons": [
+        {
+          "id": "u1-l1-schwa",
+          "order": 1,
+          "title": "Meet the Schwa",
+          "subtitle": "Keep unstressed syllables light and quick.",
+          "criticalFeature": "schwa",
+          "tip": "Relax the jaw on the small syllables; let them reduce toward an effortless ‘uh’ sound.",
+          "instruction": "Modern RP gets much of its rhythm from reduction. Important words stay clear while unstressed vowels soften toward the schwa.",
+          "listeningPairs": [
+            { "target": "A relaxed first syllable in ‘about’", "contrast": "Every vowel equally strong" },
+            { "target": "A light final syllable in ‘teacher’", "contrast": "A heavy, rhotic ending" }
+          ],
+          "phrases": [
+            "Could you pass the paper?",
+            "A cup of tea would be lovely.",
+            "We can meet at eleven.",
+            "The cinema was rather busy.",
+            "A pleasant afternoon at the cinema."
+          ]
+        },
+        {
+          "id": "u1-l2-posture",
+          "order": 2,
+          "title": "A Calm Starting Shape",
+          "subtitle": "Use a relaxed jaw and precise tongue movement.",
+          "criticalFeature": "mouth-placement",
+          "tip": "Keep the jaw easy and let the tongue do the detailed work; avoid stretching every vowel sideways.",
+          "instruction": "A calm facial posture helps the contrast between open vowels and neat consonants. Precision should never look or feel tense.",
+          "listeningPairs": [
+            { "target": "Relaxed jaw with a clear vowel", "contrast": "Tight smile with a flattened vowel" },
+            { "target": "Light lips between words", "contrast": "Over-shaped lips on every syllable" }
+          ],
+          "phrases": [
+            "I can’t quite manage that.",
+            "The answer is perfectly clear.",
+            "Open the window a little.",
+            "Let the sentence feel easy.",
+            "Calm speech can still sound wonderfully precise."
+          ]
+        },
+        {
+          "id": "u1-l3-length",
+          "order": 3,
+          "title": "Hear Vowel Length",
+          "subtitle": "Notice how length can change meaning.",
+          "criticalFeature": "vowel-length",
+          "tip": "Hold the long vowel steadily instead of making it louder; keep the short vowel compact.",
+          "instruction": "British vowel contrasts depend on shape and duration. Listen for a steady long vowel beside a neat, short one.",
+          "listeningPairs": [
+            { "target": "Long ‘ee’ in ‘sheep’", "contrast": "Short ‘i’ in ‘ship’" },
+            { "target": "Long ‘oo’ in ‘pool’", "contrast": "Short ‘u’ in ‘pull’" }
+          ],
+          "phrases": [
+            "The green leaves feel crisp.",
+            "Please leave the little dish.",
+            "The pool should be full by noon.",
+            "She picked the seat near me.",
+            "These little details make speech feel complete."
+          ]
+        },
+        {
+          "id": "u1-l4-ear-reset",
+          "order": 4,
+          "title": "The Modern RP Ear",
+          "subtitle": "Blend clarity, reduction, and a calm finish.",
+          "criticalFeature": "balanced-rhythm",
+          "tip": "Give the meaning words room and glide lightly through the grammar words between them.",
+          "instruction": "Your first mastery mix combines precise stressed words with smaller connecting words and an unforced final cadence.",
+          "listeningPairs": [
+            { "target": "Meaning words carry the beat", "contrast": "Every word receives equal weight" },
+            { "target": "A calm downward finish", "contrast": "A sharp rise on a statement" }
+          ],
+          "phrases": [
+            "I thought the meeting went rather well.",
+            "We could try the smaller table.",
+            "That was a surprisingly good answer.",
+            "I’ll see you at the station tomorrow.",
+            "A relaxed rhythm makes the whole phrase clearer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-2-vowels",
+      "order": 2,
+      "title": "Core British Vowels",
+      "subtitle": "Shape the contrasts that make Modern RP immediately recognisable.",
+      "lessons": [
+        {
+          "id": "u2-l1-trap-bath",
+          "order": 1,
+          "title": "TRAP and BATH",
+          "subtitle": "Separate the compact ‘a’ from the broad ‘ah’.",
+          "criticalFeature": "trap-bath-split",
+          "tip": "Keep ‘cat’ compact, but open and lengthen the vowel in words such as ‘class’, ‘after’, and ‘chance’.",
+          "instruction": "Modern RP uses a broad BATH vowel in a useful group of words. The contrast should be clear without becoming theatrical.",
+          "listeningPairs": [
+            { "target": "Broad vowel in ‘class’", "contrast": "Compact vowel in ‘class’" },
+            { "target": "Compact vowel in ‘cat’", "contrast": "Broad vowel in ‘cat’" }
+          ],
+          "phrases": [
+            "The black cat sat back.",
+            "We’ll ask after class.",
+            "She laughed at the last answer.",
+            "Take a chance and pass the glass.",
+            "After class, the black cat dashed past us."
+          ]
+        },
+        {
+          "id": "u2-l2-lot-thought",
+          "order": 2,
+          "title": "LOT and THOUGHT",
+          "subtitle": "Keep the short open vowel apart from the longer rounded one.",
+          "criticalFeature": "lot-thought",
+          "tip": "Let ‘lot’ stay short and open; round and lengthen the vowel in ‘thought’, ‘walk’, and ‘morning’.",
+          "instruction": "The rounded THOUGHT vowel carries more space and duration than the short, open LOT vowel.",
+          "listeningPairs": [
+            { "target": "Short open vowel in ‘clock’", "contrast": "Long rounded vowel in ‘clock’" },
+            { "target": "Long rounded vowel in ‘thought’", "contrast": "Short open vowel in ‘thought’" }
+          ],
+          "phrases": [
+            "The clock stopped at one.",
+            "I thought the walk was short.",
+            "The coffee pot is rather hot.",
+            "We talked all morning.",
+            "I thought the small clock had stopped."
+          ]
+        },
+        {
+          "id": "u2-l3-goat-face",
+          "order": 3,
+          "title": "GOAT and FACE",
+          "subtitle": "Start centrally, then glide with control.",
+          "criticalFeature": "rp-diphthongs",
+          "tip": "Begin the glide from a calm central shape; avoid jumping straight to a tight American-style endpoint.",
+          "instruction": "Modern RP diphthongs move cleanly. The first part of the vowel deserves enough space before the glide finishes.",
+          "listeningPairs": [
+            { "target": "Central start in ‘go’", "contrast": "Very back start in ‘go’" },
+            { "target": "Open start in ‘day’", "contrast": "Tight, clipped ‘day’" }
+          ],
+          "phrases": [
+            "Take the train home.",
+            "The rain may slow us down.",
+            "I don’t suppose they know.",
+            "Save a place by the window.",
+            "Jane made her way home in the rain."
+          ]
+        },
+        {
+          "id": "u2-l4-kit-fleece",
+          "order": 4,
+          "title": "KIT and FLEECE",
+          "subtitle": "Make short and long front vowels distinct.",
+          "criticalFeature": "kit-fleece",
+          "tip": "Keep KIT short and relaxed; let FLEECE stay long and steady without turning it into two vowels.",
+          "instruction": "A reliable KIT–FLEECE contrast keeps words such as ‘ship’ and ‘sheep’ immediately clear.",
+          "listeningPairs": [
+            { "target": "Short vowel in ‘sit’", "contrast": "Long vowel in ‘sit’" },
+            { "target": "Long vowel in ‘seat’", "contrast": "Short vowel in ‘seat’" }
+          ],
+          "phrases": [
+            "Please sit in this seat.",
+            "The little team did brilliantly.",
+            "Keep the receipt with the ticket.",
+            "She picked the green dish.",
+            "This little scene needs a clean finish."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-3-consonants",
+      "order": 3,
+      "title": "R & Consonants",
+      "subtitle": "Use restraint, connection, and crisp consonant detail.",
+      "lessons": [
+        {
+          "id": "u3-l1-non-rhotic-r",
+          "order": 1,
+          "title": "The Resting R",
+          "subtitle": "Do not pronounce R before a pause or consonant.",
+          "criticalFeature": "non-rhotic-r",
+          "tip": "Lengthen or colour the vowel, but let the tongue rest; save the spoken R for when a vowel follows.",
+          "instruction": "Modern RP is non-rhotic. In ‘car’, ‘hard’, and ‘morning’, the written R shapes the vowel but is not separately pronounced.",
+          "listeningPairs": [
+            { "target": "No final R in ‘car’", "contrast": "Strong final R in ‘car’" },
+            { "target": "No R before the D in ‘hard’", "contrast": "Tongue curls on the R" }
+          ],
+          "phrases": [
+            "The car is rather far.",
+            "Her first word was perfect.",
+            "It’s hard to start early.",
+            "The morning market was charming.",
+            "Arthur parked the car near the garden."
+          ]
+        },
+        {
+          "id": "u3-l2-linking-r",
+          "order": 2,
+          "title": "Linking R",
+          "subtitle": "Bring R back smoothly before a following vowel.",
+          "criticalFeature": "linking-r",
+          "tip": "Connect the words with one light R when the next word begins with a vowel; do not pause around it.",
+          "instruction": "The R in ‘far away’ links the two words. It is a bridge, not a heavy consonant.",
+          "listeningPairs": [
+            { "target": "Smooth R in ‘far away’", "contrast": "A pause between ‘far’ and ‘away’" },
+            { "target": "Light R in ‘better idea’", "contrast": "No connection between the words" }
+          ],
+          "phrases": [
+            "The car is outside.",
+            "That’s a far easier option.",
+            "Her answer arrived early.",
+            "We need a better idea.",
+            "Your elegant answer is far more interesting."
+          ]
+        },
+        {
+          "id": "u3-l3-clean-t",
+          "order": 3,
+          "title": "A Clean T",
+          "subtitle": "Choose a neat release without overworking it.",
+          "criticalFeature": "alveolar-t",
+          "tip": "Touch the tongue lightly behind the upper teeth and release cleanly; avoid turning every middle T into a strong D.",
+          "instruction": "Modern RP keeps many T sounds clearly alveolar. Natural speech may soften them, but the foundation is a precise, light contact.",
+          "listeningPairs": [
+            { "target": "Clear T in ‘better’", "contrast": "Strong D-like flap in ‘better’" },
+            { "target": "Light final T in ‘quite’", "contrast": "An explosive final T" }
+          ],
+          "phrases": [
+            "Take a little time.",
+            "The city looked quite pretty.",
+            "Put the letter on the table.",
+            "That’s a better bit of butter.",
+            "A tidy little sentence sounds much better."
+          ]
+        },
+        {
+          "id": "u3-l4-yod",
+          "order": 4,
+          "title": "News on Tuesday",
+          "subtitle": "Keep the ‘y’ glide where Modern RP expects it.",
+          "criticalFeature": "yod-retention",
+          "tip": "Let a brief ‘y’ glide lead into the vowel in ‘news’, ‘tune’, and ‘Tuesday’.",
+          "instruction": "Modern RP often keeps a yod after sounds such as N and T. Aim for a quick glide, not a separate syllable.",
+          "listeningPairs": [
+            { "target": "‘nyooz’ for ‘news’", "contrast": "‘nooz’ without the glide" },
+            { "target": "‘tyoon’ for ‘tune’", "contrast": "‘toon’ without the glide" }
+          ],
+          "phrases": [
+            "The news begins at noon.",
+            "Tuesday should suit you.",
+            "That tune is beautifully produced.",
+            "Use the new studio.",
+            "Tuesday’s news featured a brilliant new tune."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-4-music",
+      "order": 4,
+      "title": "The Music of Speech",
+      "subtitle": "Build rhythm, connection, emphasis, and confident intonation.",
+      "lessons": [
+        {
+          "id": "u4-l1-weak-forms",
+          "order": 1,
+          "title": "Weak Forms",
+          "subtitle": "Shrink the grammar words between the beats.",
+          "criticalFeature": "weak-forms",
+          "tip": "Keep ‘to’, ‘and’, ‘for’, and ‘of’ small unless they carry a special contrast.",
+          "instruction": "Natural British rhythm depends on weak forms. The listener still understands them even when they are quick and reduced.",
+          "listeningPairs": [
+            { "target": "Reduced ‘to’ in ‘going to’", "contrast": "Fully stressed ‘to’" },
+            { "target": "Light ‘and’ between nouns", "contrast": "Heavy ‘and’ on the beat" }
+          ],
+          "phrases": [
+            "I’d like a cup of tea.",
+            "We’re going to see them later.",
+            "Bread and butter will do.",
+            "It’s a matter of timing.",
+            "I was going to bring a pot of tea and biscuits."
+          ]
+        },
+        {
+          "id": "u4-l2-stress",
+          "order": 2,
+          "title": "Meaning Carries the Beat",
+          "subtitle": "Stress the words that move the thought forward.",
+          "criticalFeature": "sentence-stress",
+          "tip": "Choose two or three meaning words as anchors; make contrastive information the clearest beat.",
+          "instruction": "Stress is a meaning tool. Moving the strongest beat changes what the listener thinks is new or important.",
+          "listeningPairs": [
+            { "target": "Stress ‘blue’ to correct the colour", "contrast": "Stress every word equally" },
+            { "target": "Stress ‘Friday’ to correct the day", "contrast": "Stress the grammar words" }
+          ],
+          "phrases": [
+            "I asked for the blue one.",
+            "We’re meeting on Friday.",
+            "She only borrowed the book.",
+            "I thought you meant the smaller room.",
+            "We ordered three tickets, not thirteen."
+          ]
+        },
+        {
+          "id": "u4-l3-linking",
+          "order": 3,
+          "title": "Connected Speech",
+          "subtitle": "Let word boundaries disappear naturally.",
+          "criticalFeature": "connected-speech",
+          "tip": "Carry the final consonant into the next vowel and keep the breath moving through the whole thought.",
+          "instruction": "Fluent speech is built from thought groups, not isolated dictionary words. Connections should feel easy rather than rushed.",
+          "listeningPairs": [
+            { "target": "Connected ‘pick_it_up’", "contrast": "Three separated words" },
+            { "target": "One thought in ‘turn_it_over’", "contrast": "A pause at each boundary" }
+          ],
+          "phrases": [
+            "Pick it up on your way out.",
+            "Turn it over and have a look.",
+            "I’ll meet you in an hour.",
+            "Send it along when it’s ready.",
+            "Put it on the other table and leave it there."
+          ]
+        },
+        {
+          "id": "u4-l4-intonation",
+          "order": 4,
+          "title": "Confident Intonation",
+          "subtitle": "Use rise, fall, and continuation with purpose.",
+          "criticalFeature": "intonation",
+          "tip": "Finish statements with a settled fall, use a genuine rise for a yes-or-no question, and keep lists open until the final item.",
+          "instruction": "Intonation reveals whether a thought is finished, uncertain, contrasted, or inviting a response.",
+          "listeningPairs": [
+            { "target": "Settled fall on a statement", "contrast": "Uncertain rise on a statement" },
+            { "target": "Open rise before the final list item", "contrast": "A full stop after every item" }
+          ],
+          "phrases": [
+            "That sounds perfectly reasonable.",
+            "Are you joining us later?",
+            "We need coffee, tea, and something sweet.",
+            "I agree, but there is one small problem.",
+            "It seemed impossible at first, but we managed it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-5-academy",
+      "order": 5,
+      "title": "Academy Conversations",
+      "subtitle": "Use Modern RP in polished, playful real-world scenes.",
+      "lessons": [
+        {
+          "id": "u5-l1-introductions",
+          "order": 1,
+          "title": "A Proper Introduction",
+          "subtitle": "Sound warm, composed, and interested.",
+          "criticalFeature": "polite-intonation",
+          "tip": "Keep the greeting open and warm, then let your name finish with calm certainty.",
+          "instruction": "Polished does not mean distant. Use a gentle lift to invite conversation and a grounded finish when introducing yourself.",
+          "listeningPairs": [
+            { "target": "Warm lift on the greeting", "contrast": "Flat, detached greeting" },
+            { "target": "Calm finish on a name", "contrast": "Questioning rise on a name" }
+          ],
+          "phrases": [
+            "How lovely to meet you.",
+            "I don’t believe we’ve been introduced.",
+            "What brings you here this evening?",
+            "I’ve heard such good things about your work.",
+            "How lovely to meet you; I’m certain we’ll get on brilliantly."
+          ],
+          "setting": "academy"
+        },
+        {
+          "id": "u5-l2-seminar",
+          "order": 2,
+          "title": "The Seminar",
+          "subtitle": "Make a clear point without sounding severe.",
+          "criticalFeature": "thought-groups",
+          "tip": "Pause between ideas, not inside them, and land firmly on the word that carries your point.",
+          "instruction": "Academic clarity comes from well-shaped thought groups. Give each idea one centre of stress.",
+          "listeningPairs": [
+            { "target": "Pause between complete ideas", "contrast": "Pause in the middle of a phrase" },
+            { "target": "One main stress per thought group", "contrast": "Several competing stresses" }
+          ],
+          "phrases": [
+            "I’d like to return to the central question.",
+            "There’s a useful distinction to be made.",
+            "The evidence suggests a rather different conclusion.",
+            "Shall we examine the assumption first?",
+            "The argument is elegant, although the evidence remains wonderfully inconvenient."
+          ],
+          "setting": "academy"
+        },
+        {
+          "id": "u5-l3-tea",
+          "order": 3,
+          "title": "Tea and Tiny Disasters",
+          "subtitle": "Practise understatement and playful emphasis.",
+          "criticalFeature": "understatement",
+          "tip": "Keep the delivery calm and let one carefully stressed word reveal the joke.",
+          "instruction": "British humour often gives a dramatic event an unexpectedly mild description. The contrast lives in the rhythm.",
+          "listeningPairs": [
+            { "target": "Calm delivery with one comic stress", "contrast": "Every word delivered dramatically" },
+            { "target": "Dry downward finish", "contrast": "Explaining the joke with a large rise" }
+          ],
+          "phrases": [
+            "The kettle has staged a small rebellion.",
+            "That biscuit was structurally unsound.",
+            "One simply cannot critique the scones before tea.",
+            "The teapot survived, which is the main thing.",
+            "The entire tray collapsed, so tea was slightly more eventful than planned."
+          ],
+          "setting": "academy"
+        },
+        {
+          "id": "u5-l4-disagreement",
+          "order": 4,
+          "title": "Polite Disagreement",
+          "subtitle": "Soften the opening while keeping the point clear.",
+          "criticalFeature": "contrastive-stress",
+          "tip": "Reduce the polite opening, then place the clearest stress on the exact point of disagreement.",
+          "instruction": "A courteous phrase can frame a direct argument. Do not let politeness erase the contrast you mean to make.",
+          "listeningPairs": [
+            { "target": "Light ‘I take your point’", "contrast": "Heavy stress on every polite word" },
+            { "target": "Clear stress on the correction", "contrast": "No audible contrast" }
+          ],
+          "phrases": [
+            "I take your point, though I’m not entirely convinced.",
+            "That’s one interpretation, certainly.",
+            "I’m afraid the figures tell a different story.",
+            "We may be answering slightly different questions.",
+            "Your conclusion is beautifully phrased; it is the premise I cannot quite accept."
+          ],
+          "setting": "academy"
+        }
+      ]
+    },
+    {
+      "id": "unit-6-pub",
+      "order": 6,
+      "title": "Pub Conversations",
+      "subtitle": "Bring clarity and rhythm into relaxed, funny exchanges.",
+      "lessons": [
+        {
+          "id": "u6-l1-ordering",
+          "order": 1,
+          "title": "At the Bar",
+          "subtitle": "Make a relaxed request that still carries clearly.",
+          "criticalFeature": "friendly-request",
+          "tip": "Keep the request compact, stress the item you want, and finish with an easy downward glide.",
+          "instruction": "A busy room rewards clear stress and smooth linking. Friendly does not need to mean faint.",
+          "listeningPairs": [
+            { "target": "Clear stress on the order", "contrast": "Strong stress on every word" },
+            { "target": "Easy fall at the end", "contrast": "Abrupt command-like ending" }
+          ],
+          "phrases": [
+            "Could I have a sparkling water, please?",
+            "I’ll get this round.",
+            "Shall we find a quieter table?",
+            "I’m still deciding, which is very on brand.",
+            "Could we have two drinks and the table least likely to wobble?"
+          ],
+          "setting": "pub"
+        },
+        {
+          "id": "u6-l2-banter",
+          "order": 2,
+          "title": "Friendly Banter",
+          "subtitle": "Use contrast and timing to keep teasing warm.",
+          "criticalFeature": "comic-timing",
+          "tip": "Pause just before the playful reveal and keep your tone warm enough that the listener hears affection, not attack.",
+          "instruction": "Good banter depends on rhythm and relationship. The final stressed word often carries the twist.",
+          "listeningPairs": [
+            { "target": "Brief pause before the punch word", "contrast": "Rushing through the whole line" },
+            { "target": "Warm, smiling tone", "contrast": "Hard, confrontational tone" }
+          ],
+          "phrases": [
+            "Bold strategy, arriving after the food.",
+            "You’ve brought confidence, if not directions.",
+            "That story improves every time you tell it.",
+            "I admire the optimism behind that haircut.",
+            "Your plan has everything except a visible connection to reality."
+          ],
+          "setting": "pub"
+        },
+        {
+          "id": "u6-l3-story",
+          "order": 3,
+          "title": "Tell the Story",
+          "subtitle": "Guide attention through setup, turn, and payoff.",
+          "criticalFeature": "narrative-intonation",
+          "tip": "Keep the setup moving, lift slightly at the turn, and land the final image with a clear fall.",
+          "instruction": "A good anecdote is a sequence of thought groups. Intonation tells the listener when to wait and when the moment has landed.",
+          "listeningPairs": [
+            { "target": "Open intonation through the setup", "contrast": "A full stop after every detail" },
+            { "target": "Strong fall on the payoff", "contrast": "Uncertain rise on the payoff" }
+          ],
+          "phrases": [
+            "It began as a perfectly ordinary Tuesday.",
+            "Then the dog appeared with someone else’s umbrella.",
+            "At this point, sensible people would have gone home.",
+            "Naturally, we followed the brass band.",
+            "By midnight, I had lost an umbrella and gained a very confused marching band."
+          ],
+          "setting": "pub"
+        },
+        {
+          "id": "u6-l4-final",
+          "order": 4,
+          "title": "The Accent Ace",
+          "subtitle": "Combine sound, rhythm, linking, and comic confidence.",
+          "criticalFeature": "modern-rp-mastery",
+          "tip": "Stay relaxed: broad BATH vowel, non-rhotic R, light weak forms, connected phrasing, and one clear final beat.",
+          "instruction": "The final lesson is not about sounding exaggerated. Bring the Modern RP features together while keeping your own energy and intention.",
+          "listeningPairs": [
+            { "target": "Several features blended naturally", "contrast": "One exaggerated feature dominating" },
+            { "target": "Confident connected phrase", "contrast": "Careful word-by-word imitation" }
+          ],
+          "phrases": [
+            "I couldn’t agree more.",
+            "That sounds like a remarkably sensible plan.",
+            "I only ordered one round.",
+            "Now I’m apparently captain of the darts team.",
+            "I ordered one round and somehow became captain of the darts team."
+          ],
+          "setting": "pub"
+        }
+      ]
+    }
+  ]
+}

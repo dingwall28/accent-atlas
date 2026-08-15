@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+supabase/.temp/
+supabase/.env
+.voice-build/
+.voice-secrets/
+application_default_credentials.json

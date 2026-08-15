@@ -1,0 +1,2 @@
+-- The trusted Modern RP manifest is bundled with the score-attempt Edge Function.
+-- Publish it to course_content during deployment only after provider validation.
